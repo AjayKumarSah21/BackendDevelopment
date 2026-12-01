@@ -1,5 +1,13 @@
 # Experiment 15 — Django To-Do Application
 
+## Report links
+
+| Report | Link |
+| --- | --- |
+| View the rendered report | [Experiment 15 Django report](https://ajaykumarsah21.github.io/BackendDevelopment/Lab/Django_Todo_Experiment15_Complete/experiment15_django_report.html) |
+| View the Markdown source | [experiment15_django_report.md](https://github.com/AjayKumarSah21/BackendDevelopment/blob/main/Lab/Django_Todo_Experiment15_Complete/experiment15_django_report.md) |
+| Download the Markdown report | [Raw Markdown](https://raw.githubusercontent.com/AjayKumarSah21/BackendDevelopment/main/Lab/Django_Todo_Experiment15_Complete/experiment15_django_report.md) |
+
 ## Windows VS Code: step-by-step
 1. Extract this ZIP and open the `Django_Todo_Experiment15` folder in VS Code.
 2. Open **Terminal > New Terminal**. Make sure you are in the folder containing `manage.py`.
@@ -21,7 +29,9 @@
 - `models.py`: Task data model; `views.py`: CRUD logic; `urls.py`: URL mappings.
 - `admin.py` registers and configures the Task model in Django Admin. `apps.py` configures the Django application and its display name.
 <div>
+{% raw %}
 - `{% extends %}` inherits a full shared layout (`base.html`); `{% include %}` inserts reusable fragments (`header.html` and `footer.html`).
+{% endraw %}
 </div>
 - All state-changing forms use POST and CSRF tokens. JavaScript adds a character counter, input focus and delete confirmation.
 - The database file and virtual environment are intentionally excluded from the submission ZIP. `migrate` creates the database locally.
