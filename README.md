@@ -191,6 +191,11 @@
 <td><b>Assignment 2 (ASS2)</b></td>
 <td><a href="https://github.com/AjayKumarSah21/BackendDevelopment/tree/main/Theory/ASS2"><img src="https://img.shields.io/badge/Open-Assignment_2-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Assignment 2" /></a></td>
 <td><a href="https://ajaykumarsah21.github.io/BackendDevelopment/Theory/ASS2/report.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/View-HTML_Report-2563EB?style=flat-square&logo=readthedocs&logoColor=white" alt="View HTML Report" /></a></td><td><a href="https://ajaykumarsah21.github.io/BackendDevelopment/Theory/ASS2/assignment2_report.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Open-Report_Page-14B8A6?style=flat-square&logo=readthedocs&logoColor=white" alt="Assignment 2 report page" /></a></td><td><a href="https://github.com/AjayKumarSah21/BackendDevelopment/blob/main/Theory/ASS2/assignment2_report.md">assignment2_report.md</a></td></tr>
+<tr>
+<td align="center"><b>17</b></td>
+<td><b>FastAPI Docker CI/CD Monitoring and Scaling</b></td>
+<td><a href="https://github.com/AjayKumarSah21/BackendDevelopment/tree/main/Theory/FastAPI_Docker_CICD_Monitoring"><img src="https://img.shields.io/badge/Open-FastAPI_Project-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI project" /></a></td>
+<td align="center">—</td><td align="center">—</td><td><a href="https://github.com/AjayKumarSah21/BackendDevelopment/blob/main/Theory/FastAPI_Docker_CICD_Monitoring/report.md">report.md</a></td></tr>
 </tbody>
 </table>
 </div>
